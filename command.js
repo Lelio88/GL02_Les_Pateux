@@ -1,7 +1,8 @@
 var command = {
 check: function(){
-console.log("command Ready !")
-return true
+    console.log("Grey level checked".Grey)
+    console.log("command Ready !")
+    return true
 }
 }
 module.exports = command
