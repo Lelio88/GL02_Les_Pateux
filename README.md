@@ -3,9 +3,9 @@ TP6 GL02 - Fusée en JavaScript (GitHub, Git et développement coopératif)
 
 ## Lancement
 
-Avant de lancer la fusée, installer le module `colors` (il n'y a pas de `package.json`, donc un simple `npm install` ne suffit pas) :
+Installer les dépendances (le module `colors`), puis lancer la fusée :
 
 ```bash
-npm install colors
+npm install
 node takeoff.js
 ```
