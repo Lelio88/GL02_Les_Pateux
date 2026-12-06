@@ -1,0 +1,25 @@
+{
+  "name": "adom-cli",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lecture et comparaison de plannings PlanInfo et iCalendar depuis le terminal",
+  "type": "commonjs",
+  "bin": {
+    "adom": "bin/adom.js"
+  },
+  "scripts": {
+    "start": "node bin/adom.js",
+    "test": "jasmine --config=spec/support/jasmine.json"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@caporal/core": "3.1.5",
+    "ical.js": "2.2.1",
+    "luxon": "3.7.2"
+  },
+  "devDependencies": {
+    "jasmine": "5.12.0"
+  }
+}
