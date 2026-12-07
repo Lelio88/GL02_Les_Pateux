@@ -103,4 +103,4 @@ Remplacez `exporter` par le nom de la commande dont vous voulez consulter l’ai
 - **PlanInfo (`.pla`)** — Une plage comme `S1_19` répète la semaine type de la semaine ISO 1 à la semaine ISO 19, bornes incluses. Les demi-heures consécutives identiques d’une même journée sont regroupées.
 - **iCalendar (`.ics`)** — Adom lit les événements datés et les journées entières. Fournissez les occurrences individuellement pour les événements récurrents. Un import suivi d’un export conserve les horaires, le titre et le lieu des événements, avec des identifiants générés à l’export.
 
-À titre de transparence, le readme a été généré en partie par assistant IA (claude).
+À titre de transparence, le readme et la documentation ont été générés en partie par assistant IA (claude).
